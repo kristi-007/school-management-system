@@ -1,0 +1,68 @@
+---------------------------------------------------------------------------------------------
+				SCHOOL MANAGEMENT SYSTEM
+---------------------------------------------------------------------------------------------
+
+1. Per te Filluar Projektin si fillim shkarkoni kodin nga Github.
+
+2. Perdorni WinRar ose 7-Zip per te bere extract folder dhe ruajeni diku.
+
+3. Instaloni Python ne Kompjuterin tuaj
+
+		https://www.python.org/
+
+4. Hapni CMD 
+
+5. Navigoni tek folderi qe shkarkuat
+
+		cd -------
+
+6. Pasi te jeni tek direktoria e sakte, beni run projektin
+
+7.  python main.py
+
+8. Nje Dritare Gui Do te shafqet tek ekrani juaj nga ku mund te perdorin programin.
+
+
+
+
+Te dhenat per Accountet e Regjistruar:
+
+
+Admin :
+username : admin
+password : admin
+
+Professor:
+username : p
+password : p
+
+Student : 
+username : s
+password ss
+
+
+Shpjegime Rreth File te cilat Ndodhen :
+
+• Folderi Imazhet ==> Permban Te gjitha imazhet e perdorura ne program.
+
+• main ==> Kodi I ekzekutueshem Python.
+
+• DB ==> Kod Python i cili krijon databasen dhe me pas tabelen user ku ruhen perdoruesit.
+
+• db2 ==> Kod Python i cili shton tabelat e nevojshme tek databasa.
+
+• register ==> Kod python i cili u perdor fillimisht per regjistrimin e user.
+
+• student_db ==> Kod python i cili krijon tabelen e studenteve.
+
+
+• school_management ==> Databaza e krijuar
+
+
+
+
+Shenim >>>  Per ekzekutimin e programit nuk nevojitet asnje file pervec MAIN.py
+
+---------------------------------------------------------------------------------------------
+					FALEMINDERIT
+--------------------------------------------------------------------------------------------
